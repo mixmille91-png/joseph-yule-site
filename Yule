@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honorable Joseph Yule - Député Provincial de la Tshopo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* En-tête */
+        header {
+            background: linear-gradient(135deg, #1e3a6c, #2c5aa0);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: #1e3a6c;
+            padding: 15px 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin: 0 15px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #a8d1ff;
+        }
+        
+        /* Sections générales */
+        section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #1e3a6c;
+            font-size: 2rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: #2c5aa0;
+            margin: 10px auto;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        /* Section À Propos */
+        #apropos {
+            background-color: white;
+        }
+        
+        /* Section Vidéo */
+        #video {
+            background-color: #f0f7ff;
+        }
+        
+        .video-container {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .video-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #2c5aa0;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+            margin: 15px 0;
+        }
+        
+        .video-button:hover {
+            background: #1e3a6c;
+        }
+        
+        /* Section Actualités */
+        #actualites {
+            background-color: white;
+        }
+        
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .news-card {
+            border-left: 4px solid #2c5aa0;
+        }
+        
+        .news-date {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        .news-title {
+            color: #1e3a6c;
+            margin-bottom: 10px;
+        }
+        
+        /* Section Projets */
+        #projets {
+            background-color: #f0f7ff;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .project-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .project-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #2c5aa0;
+        }
+        
+        /* Section Contact */
+        #contact {
+            background-color: white;
+        }
+        
+        .contact-info {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .contact-email {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #f0f7ff;
+            border-radius: 5px;
+            color: #1e3a6c;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        /* Pied de page */
+        footer {
+            background: #1e3a6c;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-links li {
+                margin: 5px 0;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <div class="container">
+            <img src="/yule.jpg" alt="Honorable Joseph Yule" class="profile-img">
+            <h1>Honorable Joseph Yule</h1>
+            <p class="subtitle">Mutu Ya Batu - Député Provincial de la Tshopo</p>
+            <p class="subtitle">"Nous n'allons pas beaucoup parler, vous allez voir les actes."</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#video">Vidéo</a></li>
+                <li><a href="#actualites">Actualités</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section À Propos -->
+    <section id="apropos">
+        <div class="container">
+            <h2 class="section-title">À Propos</h2>
+            <div class="card">
+                <p>L'<strong>Honorable Joseph Yule</strong>, connu sous le nom de <strong>"Mutu Ya Batu"</strong> (l'Homme du Peuple), est député provincial de la ville de Kisangani à l'Assemblée provinciale de la Tshopo en République Démocratique du Congo.</p>
+                <p>Membre de l'<strong>UDPS</strong>, le parti au pouvoir, Joseph Yule incarne une nouvelle approche politique basée sur l'action concrète et le service direct à la population.</p>
+                
+                <h3 style="margin-top: 20px; color: #1e3a6c;">Engagements et Actions Récentes</h3>
+                <ul style="margin-top: 15px; padding-left: 20px;">
+                    <li style="margin-bottom: 8px;"><strong>🔒 Sécurité à Lubunga :</strong> Intervention active face à la recrudescence des violences dans la commune de Lubunga</li>
+                    <li style="margin-bottom: 8px;"><strong>👥 Relation avec la Population :</strong> Porte toujours ouverte aux préoccupations des citoyens</li>
+                    <li style="margin-bottom: 8px;"><strong>🔄 Nouvelle Façon de Gouverner :</strong> Rupture avec les mauvaises pratiques du passé</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Vidéo -->
+    <section id="video">
+        <div class="container">
+            <h2 class="section-title">Vidéo Récente</h2>
+            <div class="video-container">
+                <a href="https://www.facebook.com/boyomarevolution1/videos/401441839079586/" target="_blank" class="video-button">
+                    📺 Voir la vidéo sur Facebook
+                </a>
+                <p>Cliquez pour voir la vidéo "Désormais Honorable Joseph Yule - The 666 Miliki"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Actualités -->
+    <section id="actualites">
+        <div class="container">
+            <h2 class="section-title">Actualités Récentes</h2>
+            <div class="news-grid">
+                <div class="card news-card">
+                    <div class="news-date">15 Mai 2024</div>
+                    <h3 class="news-title">Intervention sur la sécurité à Lubunga</h3>
+                    <p>L'Honorable Joseph Yule est intervenu activement face à la recrudescence des violences dans la commune de Lubunga, appelant à un dialogue entre les communautés Mbole et Lengola.</p>
+                </div>
+                
+                <div class="card news-card">
+                    <div class="news-date">10 Avril 2024</div>
+                    <h3 class="news-title">Lancement d'un projet de développement communautaire</h3>
+                    <p>Un nouveau projet visant à améliorer l'accès à l'eau potable dans les zones rurales de la Tshopo a été inauguré cette semaine.</p>
+                </div>
+                
+                <div class="card news-card">
+                    <div class="news-date">28 Mars 2024</div>
+                    <h3 class="news-title">Réunion avec les jeunes entrepreneurs</h3>
+                    <p>Une séance de travail a réuni le député et des jeunes porteurs de projets pour discuter des défis de l'entreprenariat dans la province.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets">
+        <div class="container">
+            <h2 class="section-title">Projets & Engagements</h2>
+            <div class="projects-grid">
+                <div class="card project-card">
+                    <div class="project-icon">🛡️</div>
+                    <h3>Sécurité Publique</h3>
+                    <p>Travail actif pour la paix et la cohésion sociale dans tous les territoires de la Tshopo, notamment via des médiations communautaires.</p>
+                </div>
+                
+                <div class="card project-card">
+                    <div class="project-icon">💧</div>
+                    <h3>Eau & Assainissement</h3>
+                    <p>Programme de forage de puits et de réhabilitation des systèmes d'adduction d'eau potable dans les zones rurales défavorisées.</p>
+                </div>
+                
+                <div class="card project-card">
+                    <div class="project-icon">👨‍🏫</div>
+                    <h3>Éducation & Jeunesse</h3>
+                    <p>Appui à la scolarisation, équipement des écoles et promotion de la formation professionnelle des jeunes pour un avenir meilleur.</p>
+                </div>
+                
+                <div class="card project-card">
+                    <div class="project-icon">🏥</div>
+                    <h3>Santé Communautaire</h3>
+                    <p>Amélioration de l'accès aux soins de santé primaires dans les zones reculées de la province.</p>
+                </div>
+                
+                <div class="card project-card">
+                    <div class="project-icon">🌱</div>
+                    <h3>Développement Rural</h3>
+                    <p>Soutien à l'agriculture familiale et aux initiatives de développement économique local.</p>
+                </div>
+                
+                <div class="card project-card">
+                    <div class="project-icon">🔧</div>
+                    <h3>Infrastructures</h3>
+                    <p>Réhabilitation des routes et des infrastructures essentielles pour désenclaver les territoires.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-info">
+                <p>Pour toute question ou préoccupation, n'hésitez pas à contacter l'Honorable Joseph Yule :</p>
+                <a href="mailto:mixmille91@gmail.com" class="contact-email">mixmille91@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Honorable Joseph Yule - Mutu Ya Batu. Tous droits réservés.</p>
+            <p>Député Provincial de la Tshopo, République Démocratique du Congo</p>
+        </div>
+    </footer>
+</body>
+</html>
